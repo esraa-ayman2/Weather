@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+::selection {
+  color: #04283a;
+  background: #ffffff;
+}
+@import url("https://fonts.googleapis.com/css2?family=Allerta+Stencil&display=swap");
+
+body {
+  background-color: #eee;
+}
+
+nav {
+  z-index: 99999;
+  box-shadow: 0 0 6px 2px rgba(15, 15, 16, 0.315);
+}
+nav li a {
+  color: #01527b;
+  transition: all 0.5s;
+  font-weight: 600;
+}
+nav li a:hover {
+  background-color: #01527b;
+  color: aliceblue;
+  outline: 2px #01527b solid;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+.input-group .form-control {
+  padding: 10px 15px;
+}
+.button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  bottom: 5px;
+}
+
+.contact-form button,
+.site-footer .button {
+  padding: 5px 30px;
+  background-color: #01527b;
+  color: aliceblue;
+  z-index: 6666;
+  transition: all 0.5s;
+  outline: 2px #01527b solid;
+}
+.button:hover,
+.contact-form button:hover {
+  background-color: #ffffff;
+  color: #01527b;
+  outline: 2px #01527b solid;
+}
+.button:hover {
+  background-color: #ffffff;
+  color: #01527b;
+  outline: 2px #01527b solid;
+}
+.Subscribe,
+.submit {
+  padding: 5px 10px;
+}
+.site-footer {
+  background-color: #161d2c;
+}
+
+footer i {
+  color: #ffffff;
+  background-color: #01527b;
+  transition: all 0.5s;
+}
+footer i:hover {
+  color: #01527b;
+  background-color: #fff;
+  outline: 1.8px #01527b solid;
+}
+.input-contact input,
+.input-contact textarea {
+  outline: 2px gray solid;
+}
+.input-contact input:hover,
+.input-contact input:focus,
+.input-contact textarea:hover,
+.input-contact textarea:focus {
+  outline: 3px solid rgb(71, 171, 221);
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.animate-left {
+  animation: slideLeft 1s ease forwards;
+}
+.animate-right {
+  animation: slideRight 1s ease forwards;
+}
+.contact-section {
+  background: #000000;
+}
+.breadcrumb {
+  background-color: #161d2c;
+}
+.breadcrumb i {
+  transform: translateY(30%);
+}
+/* .breadcrumb a::after {
+  content: " ";
+  display: inline-block;
+  vertical-align: middle;
+  width: 12px;
+  height: 7px;
+  color: #ffffff;
+  background: url(images/arrow-gray.png) no-repeat;
+  margin: 0 10px;} */
