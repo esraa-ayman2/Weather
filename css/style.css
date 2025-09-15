@@ -39,7 +39,7 @@ input {
   z-index: 2;
 }
 section {
-  background-image: url(/images/beauty-daylight-stratosphere-abstract-space.jpg);
+  background-image: url(../images/beauty-daylight-stratosphere-abstract-space.jpg);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
